@@ -1,0 +1,28 @@
+{
+  "name": "kronos-x-md",
+  "version": "1.0.0",
+  "description": "KRONOS X MD - Multi Session WhatsApp Bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Kronos",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.0",
+    "@distube/ytdl-core": "^4.15.1",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "fs-extra": "^11.3.0",
+    "node-cache": "^5.1.2",
+    "pino": "^9.6.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "ffmpeg-static": "^5.2.0",
+    "yt-dlp-exec": "^1.0.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
