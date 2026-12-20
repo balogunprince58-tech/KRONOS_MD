@@ -1,5 +1,5 @@
 function digits(v) { return String(v || "").split(":")[0].replace(/\D/g, ""); }
-function normList(list) { if (!Array.isArray(list)) return []; return list.map(x => digits(x)); }
+function normList(list) { if b(!Array.isArray(list)) return []; return list.map(x => digits(x)); }
 function getAllParticipantIds(p) {
   const ids = new Set();
   const add = (v) => { const d = digits(v); if (d) ids.add(d); };
